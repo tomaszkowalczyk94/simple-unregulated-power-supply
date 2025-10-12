@@ -7,7 +7,7 @@
 
 
 ## parts
-![alt text](image.png)
+![alt text](image-6.png)
 
 * https://pl.aliexpress.com/item/1005008551649109.html?spm=a2g0o.order_list.order_list_main.47.38ad1c24iWRzLs&gatewayAdapt=glo2pol#nav-specification
 * 4 x Rectifier diode 1N4007 (1A 1000V)
