@@ -1,30 +1,46 @@
-# simple-unregulated-power-supply
+# Simple 5V Regulated Power Supply
 
-![alt text](image-4.png)
-![alt text](image-5.png)
-![alt text](image-1.png)
-![alt text](image-3.png)
+![Project Showcase](image-4.png)
 
+A simple, custom-built DIY 5V DC power supply. This project converts standard 220V AC mains voltage down to a stable 5V DC output, perfect for powering microcontrollers, LEDs, or small DIY electronics projects. The circuit is assembled on a perfboard and safely housed in a custom 3D-printed enclosure.
 
-## parts
-![alt text](image-6.png)
+## ⚡ How It Works
+The circuit uses a classic linear power supply design:
+1. **Step-Down:** A transformer drops the 220V AC mains down to 12V AC.
+2. **Rectification:** A Graetz bridge (built with four 1N4007 diodes) converts the AC voltage into pulsating DC.
+3. **Smoothing:** A 470µF electrolytic capacitor smooths out the voltage ripples.
+4. **Regulation:** An L7805 linear voltage regulator steps the voltage down to a clean and stable 5V DC.
+5. **Indication:** A yellow LED (with a 220Ω current-limiting resistor) serves as a power-on indicator.
 
-* https://pl.aliexpress.com/item/1005008551649109.html?spm=a2g0o.order_list.order_list_main.47.38ad1c24iWRzLs&gatewayAdapt=glo2pol#nav-specification
-* 4 x Rectifier diode 1N4007 (1A 1000V)
-* fuse 0.2A
-* 7805 Voltage Regulator
-* yellow diode
-* resistor 220 om
-* capacitor 470 uf
+![Circuit Schematic](image-6.png)
+*(Circuit diagram of the power supply)*
 
-## files
-* STL files for case: 
-*  * [case-PartBody.stl](case-PartBody.stl) 
-* * [case-Partwieczko.stl](case-Partwieczko.stl)
-* free cad case project [case.FCStd](case.FCStd)
+## 🛠️ Bill of Materials (BOM)
+* 1x 220V to 12V AC Step-Down Transformer (2W) - [Link to part](https://pl.aliexpress.com/item/1005008551649109.html)
+* 4x 1N4007 Rectifier Diodes (1A, 1000V)
+* 1x L7805CV Voltage Regulator (5V output)
+* 1x 470µF Electrolytic Capacitor
+* 1x 0.2A Glass Fuse (for circuit protection)
+* 1x Yellow LED
+* 1x 220Ω Resistor
+* 1x Perfboard (5x7 cm)
+* Wires, solder, and a power cord
 
-## links/notes
-* youtube.com/watch?time_continue=279&v=S9UgBPRZOXo&embeds_referring_euri=https%3A%2F%2Fwww.perplexity.ai%2F&embeds_referring_origin=https%3A%2F%2Fwww.perplexity.ai&source_ve_path=Mjg2NjY
-* https://makingcircuits.com/blog/how-to-design-power-supply-simplest-to/
-* Graetz Bridge
+## 📦 3D Printed Enclosure
+The project includes a custom-designed, fully 3D-printable case featuring ventilation slots to keep the transformer and regulator cool.
 
+**Provided Files:**
+* `case.FCStd` - Original FreeCAD project file for easy modifications.
+* `case-PartBody.stl` - The main body/base of the enclosure.
+* `case-Partwieczko.stl` - The top lid/cover.
+
+![Inside the case](image-5.png)
+
+## 📚 References & Inspiration
+This project was built with the help of the following resources:
+* [How to Design a Power Supply](https://makingcircuits.com/blog/how-to-design-power-supply-simplest-to/) (Making Circuits Blog)
+* [Graetz Bridge Rectifier Explained](https://en.wikipedia.org/wiki/Diode_bridge)
+* [YouTube Video Reference](https://youtube.com/watch?time_continue=279&v=S9UgBPRZOXo)
+
+---
+*Feel free to use, modify, and improve upon this design!*
